@@ -5,8 +5,18 @@
 Ephecopoly est une sorte de monopoly modifier et légèrement simplifié. Il y a 2 joueurs qui s'affronte dans une partie de style classique ou l'argents est remplacé par des ECTS et les propriétées par cours à étudier (ou non). Les principes du monopoly de base sont respecter et la position des cases du plateau également.
 
 ### Cahier des charges
+Il faut réaliser un monopoly adapter, avec tous les fonctions fondamentale de celui-ci:
+* Des joueurs qui se déplace le long d'un plateau en fonction de leurs jet de dés
+* Des cours a étudier ou non, ainsi que des cases spécials (inteerogations, examens, prison,...)
+* Le but étant d'obtenir un maximum d'ECTS (c'est la monnaie du jeux) ou de parvenir a ruiner ces concurrents.
 
-### Diagramme UML
+Cependant, il sera simplifié.
+* Il n'y aura pas d'échange de cours possible ni même de pouvoir améliorer un cours déjà acquis.
+* Il n'y a pas de bases de données pour les cases chance ou communauté (elles seront remplacées)
+
+###   Diagramme UML
+
+_image à insérer_
 
 ### Comment y jouer
 
@@ -15,14 +25,11 @@ Ensuite enregister dans votre workplace toutes les Classes du dossier code 2.0
 Et enfin laisser la classe .  .  .  . pour jouer en mode console ou la classe .  .  .  . pour le mode gui (graphique).
 
 
-
-
-
 ### pointeur vers les rapport intermédiaires et finaux
 
-Encore à faire.
+_Encore à faire._
 
 ## Dévellopeur 
-  * Noé Lambin
-  * Gérault Blondeau 
+  * **Noé Lambin**
+  * **Gérault Blondeau** 
 
