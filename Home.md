@@ -19,7 +19,7 @@ Cependant, il sera simplifié.
 
 ###   Diagramme UML
 
-_image à insérer_
+![](https://gyazo.com/d330121389fc1e8bbe1790c1d9125b83)
 
 ### Comment y jouer
 
