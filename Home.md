@@ -2,15 +2,15 @@
 
 ### Présentation rapide
 
-Ephecopoly est une sorte de monopoly modifier et légèrement simplifié. Il y a entre 2 et 6 joueurs qui s'affrontent dans une partie de style classique ou l'argent est remplacé par des ECTS et les propriétées par des cours à étudier (ou non). Les principes du monopoly de base sont respecter et la position des cases du plateau également.
+Ephecopoly est une sorte de Monopoly modifier et légèrement simplifié. Il y a entre 2 et 6 joueurs qui s'affrontent dans une partie de style classique ou l'argent est remplacé par des ECTS et les propriétés par des cours à étudier (ou non). Les principes du Monopoly de base sont respecter et la position des cases du plateau également.
 
 ### Cahier des charges
-Il faut réaliser un monopoly adapter, avec tous les fonctions fondamentale de celui-ci:
+Il faut réaliser un Monopoly adapter, avec tous les fonctions fondamentales de celui-ci:
 
-* Créer un système pour indiquer le nombres de joueurs (entre 2 et 6).
+* Créer un système pour indiquer le nombre de joueurs (entre 2 et 6).
 * Enregistrer les noms des joueurs (entre 4 et 10 caractères).
-* Des joueurs qui se déplace le long d'un plateau en fonction de leurs jet de dés.
-* Des cours a étudier ou non, ainsi que des cases spécials (interogations, examens, prison,...).
+* Des joueurs qui se déplace le long d'un plateau en fonction de leurs jets de dés.
+* Des cours a étudier ou non, ainsi que des cases spéciales (intérogations, examens, prison,...).
 * Le but étant d'obtenir un maximum d'ECTS (c'est la monnaie du jeux) ou de parvenir a ruiner ces concurrents.
 
 Cependant, il sera simplifié.
