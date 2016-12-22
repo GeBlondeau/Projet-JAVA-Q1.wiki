@@ -6,6 +6,9 @@ Ephecopoly est une sorte de monopoly modifier et légèrement simplifié. Il y a
 
 ### Cahier des charges
 Il faut réaliser un monopoly adapter, avec tous les fonctions fondamentale de celui-ci:
+
+* Créer un système pour indiquer le nombres de joueurs (entre 2 et 6).
+* Enregistrer les noms des joueurs (entre 4 et 10 caractères).
 * Des joueurs qui se déplace le long d'un plateau en fonction de leurs jet de dés.
 * Des cours a étudier ou non, ainsi que des cases spécials (interogations, examens, prison,...).
 * Le but étant d'obtenir un maximum d'ECTS (c'est la monnaie du jeux) ou de parvenir a ruiner ces concurrents.
