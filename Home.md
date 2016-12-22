@@ -2,7 +2,7 @@
 
 ### Présentation rapide
 
-Ephecopoly est une sorte de monopoly modifier et légèrement simplifié. Il y a 2 joueurs qui s'affronte dans une partie de style classique ou l'argents est remplacé par des ECTS et les propriétées par cours à étudier (ou non). Les principes du monopoly de base sont respecter et la position des cases du plateau également.
+Ephecopoly est une sorte de monopoly modifier et légèrement simplifié. Il y a entre 2 et 6 joueurs qui s'affrontent dans une partie de style classique ou l'argent est remplacé par des ECTS et les propriétées par des cours à étudier (ou non). Les principes du monopoly de base sont respecter et la position des cases du plateau également.
 
 ### Cahier des charges
 Il faut réaliser un monopoly adapter, avec tous les fonctions fondamentale de celui-ci:
