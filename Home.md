@@ -31,7 +31,7 @@ Et enfin utiliser la classe JeuxVueConsole pour jouer en mode console ou la clas
 
 ### pointeur vers les rapport intermédiaires et finaux
 
-_Encore à faire._
+[https://github.com/GeBlondeau/Projet-JAVA-Q1/wiki/Rapport-Final](https://github.com/GeBlondeau/Projet-JAVA-Q1/wiki/Rapport-Final)
 
 ## Dévellopeur 
   * **Noé Lambin**
